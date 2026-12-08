@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto - El Mundo del Fútbol</title>
+
+    <link rel="stylesheet" href="Css/estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Contacto</h1>
+    <p>Queremos conocer tu opinión sobre el fútbol</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="noticias.html">Noticias</a>
+    <a href="equipos.html">Equipos</a>
+    <a href="jugadores.html">Jugadores</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+
+    <section>
+        <h2>Envíanos un mensaje</h2>
+
+        <form id="formulario">
+
+            <p>Nombre:</p>
+            <input type="text" id="nombre"
+                   placeholder="Escribe tu nombre" required>
+
+            <p>Correo electrónico:</p>
+            <input type="email" id="correo"
+                   placeholder="Escribe tu correo" required>
+
+            <p>Mensaje:</p>
+            <textarea id="mensaje"
+                      placeholder="Escribe tu mensaje"
+                      required></textarea>
+
+            <br><br>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 El Mundo del Fútbol</p>
+</footer>
+
+<script>
+
+document.getElementById("formulario").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    var nombre = document.getElementById("nombre").value;
+    var correo = document.getElementById("correo").value;
+    var mensaje = document.getElementById("mensaje").value;
+
+    alert("¡Gracias por contactarnos, " + nombre + "! Tu mensaje ha sido recibido.");
+
+    this.reset();
+
+});
+
+</script>
+
+</body>
+</html>

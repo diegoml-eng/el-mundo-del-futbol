@@ -1,0 +1,177 @@
+
+/* ESTILOS GENERALES */
+
+body {
+    color: rgb(255, 255, 255);
+    background-color: #0e1823;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ENLACES */
+
+a:link {
+    color: rgb(139, 222, 118);
+}
+
+a:hover {
+    color: rgb(255, 215, 0);
+}
+
+a:active {
+    color: rgb(255, 100, 100);
+}
+
+/* TITULOS */
+
+h1 {
+    color: rgba(255, 255, 255, 0.95);
+    text-align: center;
+    font-size: 38px;
+}
+
+h2 {
+    color: #99cead;
+}
+
+h3 {
+    color: tomato;
+}
+
+/* PARRAFOS */
+
+p {
+    color: mediumseagreen;
+    font-size: 17px;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #087830;
+    padding: 30px;
+    text-align: center;
+}
+
+/* MENU */
+
+nav {
+    background-color: #17212b;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* SECCIONES */
+
+section {
+    background-color: #1c2b36;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+}
+
+/* IMAGENES */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* VIDEO */
+
+video {
+    display: block;
+    max-width: 100%;
+    margin: 20px auto;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #087830;
+    padding: 20px;
+    text-align: center;
+}
+
+/* CENTRAR EL CONTENIDO DE LAS SECCIONES */
+
+section {
+    text-align: center;
+}
+
+/* CENTRAR IMAGENES */
+
+section img {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    height: auto;
+}
+
+/* CENTRAR VIDEOS */
+
+section video {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+}
+
+/* CENTRAR LISTAS */
+
+section ul,
+section ol {
+    display: table;
+    margin: 20px auto;
+    text-align: left;
+}
+
+/* CENTRAR TABLAS */
+
+section table {
+    margin: 20px auto;
+}
+
+
+/* FORMULARIO DE CONTACTO */
+
+form {
+    max-width: 500px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+button {
+    background-color: #087830;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #35e878;
+    color: #101820;
+}
